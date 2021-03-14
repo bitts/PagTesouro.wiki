@@ -1,0 +1,12 @@
+Agora sim ficou mais fácil do que nunca, o sistema virou um plugin do Joomla!
+
+Instale o plugin e um menu ira aparecer em "Componentes" > "PagTesouro"
+![Instale o Plugin](http://mbitts.com/exercito/pagtesouro/Screenshot_20210314_001103.png)
+
+
+Depois é só cadastrar os Tokens e Serviços que desejar
+![Formulário de Cadastro de Tokens e Serviços](http://mbitts.com/exercito/pagtesouro/Screenshot_20210314_001146.png)
+
+E por fim ele estará disponível através da url "?option=com_pagtesouro"
+![Finalmente](http://mbitts.com/exercito/pagtesouro/Screenshot_20210314_001217.png)
+
