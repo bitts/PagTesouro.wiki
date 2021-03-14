@@ -1,5 +1,7 @@
 Agora sim ficou mais fácil do que nunca, o sistema virou um plugin do Joomla!
 
+Faça o download do arquivo [INSTALADOR.zip](https://github.com/bitts/PagTesouro/releases/download/v2.0/INSTALADOR.zip)
+
 Instale o plugin e um menu ira aparecer em "Componentes" > "PagTesouro"
 ![Instale o Plugin](http://mbitts.com/exercito/pagtesouro/Screenshot_20210314_001103.png)
 
