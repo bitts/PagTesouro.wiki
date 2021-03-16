@@ -1,4 +1,4 @@
-Agora sim ficou mais fácil do que nunca, o sistema virou um plugin do Joomla!
+Agora sim ficou mais fácil do que nunca, o sistema virou um Componente do Joomla!
 
 Faça o download do arquivo [INSTALADOR.zip](https://github.com/bitts/PagTesouro/releases/download/v2.0/INSTALADOR.zip)
 
