@@ -1,1 +1,0 @@
-* [Material de Apoio](https://github.com/bitts/PagTesouro/wiki/Material-de-Apoio)
