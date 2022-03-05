@@ -3,6 +3,7 @@ Agora sim ficou mais fácil do que nunca, o sistema virou um Componente do Jooml
 Faça o download do arquivo do componente Joomla do [PagTesouro](https://github.com/bitts/PagTesouro/archive/refs/tags/v2.2.zip)
 
 Instale o plugin e um menu ira aparecer em "Componentes" > "PagTesouro"
+
 ![Instale o Plugin](http://mbitts.com/exercito/pagtesouro/Screenshot_20210314_001103.png)
 
 
