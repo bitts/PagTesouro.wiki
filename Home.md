@@ -13,6 +13,8 @@ Ok, Let's go!!!
 
 
 Instale o plugin e um menu ira aparecer em "Componentes" > "PagTesouro"
+![Instale o Plugin](http://mbitts.com/exercito/pagtesouro/PagTesouro-search_joomla.png)
+
 ![Instale o Plugin](http://mbitts.com/exercito/pagtesouro/Screenshot_20210314_001103.png)
 
 
