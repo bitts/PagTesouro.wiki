@@ -5,8 +5,52 @@
 
 Para todo Token é precisar conter pelo menos um Serviço, caso isso não ocorra esta mensagem de erro é apresentada, para resolver acesse o Painel Administrativo do Joomla e verifique o cadastro do PagTesouro se para cada  token pelo menos um serviço esta cadastrado.
 
-![Verifique o seu cadastro](http://mbitts.com/exercito/pagtesouro/Screenshot_20210314_006666.png))
+![Verifique o seu cadastro](http://mbitts.com/exercito/pagtesouro/Screencapture_20220317_172746.png)
 
+O layout básico do arquivo JSON é:
+```
+[
+   {
+      "uge_cod":"11111111",
+      "uge_descricao":"1\u00ba Centro de Telem\u00e1tica de \u00c1rea",
+      "tokens":[
+         {
+            "token":"333333333333333",
+            "servicos":[
+               {
+                  "codigo":"44444444",
+                  "descricao":"555555555"
+               }
+            ]
+         }
+      ]
+   },
+   {
+      "uge_cod":"7777",
+      "uge_descricao":"888888",
+      "tokens":[
+         {
+            "token":"99999999999999999",
+            "servicos":[
+               {
+                  "codigo":"0000",
+                  "descricao":"000"
+               },
+               {
+                  "codigo":"1111",
+                  "descricao":"111"
+               },
+               {
+                  "codigo":"222",
+                  "descricao":"222"
+               }
+            ]
+         }
+      ]
+   }
+]
+
+```
 
 - ## Token de acesso inválido
 
