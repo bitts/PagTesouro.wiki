@@ -54,7 +54,7 @@ O layout básico do arquivo JSON é:
 
 - ## Token de acesso inválido
 
-Provavelmente seu Token não esta ativo no sistema do [SISGRU](www.sisgru.tesouro.gov.br), verifique pendências neste sistema.
+Provavelmente seu Token não esta ativo no sistema do [SISGRU](http://www.sisgru.tesouro.gov.br), verifique pendências neste sistema.
 
 - ## Não foi possível estabelecer conexão com nenhum dos métodos conhecidos.
 
